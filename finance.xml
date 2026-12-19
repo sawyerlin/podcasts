@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>财经故事</title>
+<link>https://sawyerlin.github.io/podcasts/</link>
+<language>zh-cn</language>
+<description>两个人聊一件真实的财经事：一个人替你问，一个人把复杂的逻辑拆成一条清楚的线。每集最后说我们系统对相关资产的看法，
+连同它过去说中几次；到期了，下一集开头先对账，对了错了都说。不构成投资建议。
+
+本节目由 AI 辅助撰稿，两位主持是合成语音；选题、判断和取舍是我们的。不构成投资建议。</description>
+<itunes:summary>两个人聊一件真实的财经事：一个人替你问，一个人把复杂的逻辑拆成一条清楚的线。每集最后说我们系统对相关资产的看法，
+连同它过去说中几次；到期了，下一集开头先对账，对了错了都说。不构成投资建议。
+
+本节目由 AI 辅助撰稿，两位主持是合成语音；选题、判断和取舍是我们的。不构成投资建议。</itunes:summary>
+<itunes:author>财经故事</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<itunes:image href="https://sawyerlin.github.io/podcasts/finance.jpg"/>
+<image><url>https://sawyerlin.github.io/podcasts/finance.jpg</url><title>财经故事</title><link>https://sawyerlin.github.io/podcasts/</link></image>
+<itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+<itunes:owner><itunes:name>财经故事</itunes:name><itunes:email>sawyer.lin@gmail.com</itunes:email></itunes:owner>
+<atom:link href="https://sawyerlin.github.io/podcasts/finance.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 19 Dec 2026 11:00:45 +0000</lastBuildDate>
+<item><title>美国楼市成交跌到低位：房价为何还撑着？</title><description>老周，科罗拉多的瓦莱丽卖房挂了近三个月，连个烂报价都没收到。她把挂牌价下调了5万美元，还是没有报价。新价格是77.5万美元。可全美房价没跌多少，咱们今天拆拆这个怪象。好。咱们先一起留个问题：买家已经买不起，卖家也不肯大幅降价，为什么最后显出来的是成交少，房价却还撑着？
+本集说到的系统看法（到期后在节目里对账）：美国房屋建商股（不是房价本身）一个月看跌，2027-01-13 到期；美国房屋建商股（不是房价本身）一个季度看跌，2027-03-15 到期。
+不构成投资建议。
+
+本节目由 AI 辅助撰稿，两位主持是合成语音；选题、判断和取舍是我们的。不构成投资建议。</description><itunes:summary>老周，科罗拉多的瓦莱丽卖房挂了近三个月，连个烂报价都没收到。她把挂牌价下调了5万美元，还是没有报价。新价格是77.5万美元。可全美房价没跌多少，咱们今天拆拆这个怪象。好。咱们先一起留个问题：买家已经买不起，卖家也不肯大幅降价，为什么最后显出来的是成交少，房价却还撑着？
+本集说到的系统看法（到期后在节目里对账）：美国房屋建商股（不是房价本身）一个月看跌，2027-01-13 到期；美国房屋建商股（不是房价本身）一个季度看跌，2027-03-15 到期。
+不构成投资建议。
+
+本节目由 AI 辅助撰稿，两位主持是合成语音；选题、判断和取舍是我们的。不构成投资建议。</itunes:summary><guid isPermaLink="false">2026-w51-finance_story-1-finance_story</guid><pubDate>Fri, 18 Dec 2026 05:39:32 +0000</pubDate><enclosure url="https://op3.dev/e/sawyerlin.github.io/podcasts/finance/2026-w51-finance_story-1-finance_story.mp3" length="5409061" type="audio/mpeg"/><itunes:duration>00:11:16</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
+</channel>
+</rss>
